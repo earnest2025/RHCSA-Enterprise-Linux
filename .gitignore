@@ -1,0 +1,29 @@
+﻿# Office & OnlyOffice temporary lock files
+~$*.docx
+~$*.doc
+.~lock.*
+*.tmp
+
+# Personal Word reference guides (keep local)
+**/docs/
+docs/
+*.docx
+*.doc
+
+# Lab execution logs & temporary backups
+**/logs/*.log
+*.bak
+*.orig
+
+# SSH keys, credentials & environment secrets
+*.pem
+*.key
+*.ppk
+id_rsa*
+id_ed25519*
+.env
+
+# OS & VS Code local cache
+.DS_Store
+Thumbs.db
+.vscode/
